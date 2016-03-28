@@ -1,1 +1,1 @@
-Welcome to the node-weixin-message wiki!
+欢迎使用node-weixin-message
